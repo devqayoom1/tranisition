@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+
+    body{
+         margin: 0;
+         height: 700px;
+         display: flex;
+         justify-content: center;
+         align-items: center;
+         flex-direction: column;
+         background-color: black;
+         
+
+    }
+    
+.heading{
+    color: aqua;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.parents{
+border: 5px solid red;
+height: 350px;
+width: 200px;
+background-color: brown;
+align-items: center;
+
+
+}
+.box1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      text-align: center;
+        justify-content: center;
+        height: 150px;
+        width: 150px;
+        margin: 15px;
+        color: brown;
+        font-size: 40px;
+        background-color: rgb(157, 255, 0);
+        border-radius:100px;
+        align-items: center;
+        animation-name:SMIT ;
+         animation-duration: 4s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease;
+
+}
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+      text-align: center;
+        justify-content: center;
+        height: 150px;
+        width: 150px;
+        margin: 15px;
+        color: brown;
+        font-size: 40px;
+        background-color: rgb(255, 187, 0);
+        border-radius: 50px;
+        align-items: center;
+        animation-name:SMIT ;
+         animation-duration: 4s;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-timing-function: ease;
+
+}
+
+@keyframes SMIT {
+    0%{
+        transform: translateX(0) rotate(0deg);
+    }
+    25%{
+        transform: translateX(180px) rotate(180deg);
+    }
+    50%{
+        transform: translateY(-140PX) rotate(170deg);
+    }
+    75%{
+        transform: translateX(140px) rotate(170deg);
+    }
+    100%{
+        transform: translate(0) rotate(200deg);
+    }
+}
+.box1:hover{
+    background-color:rgb(168, 42, 42) ;
+    color: white;
+    height: 270px;
+    width: 360px;
+    
+    
+}
+
+.box2:hover{
+    background-color: gray;
+    height: 250px;
+    width: 200px;
+    color: white;
+}
+</style>
+<body>
+
+    <div class="heading">
+        <h1>GOVT DEGREE COLLEGE GHOTKI </h1>
+    </div>
+
+    <div class="parents">
+        <div class="box1">moon</div>
+        <div class="box2">chourse</div>
+    </div>
+    
+</body>
+</html>
